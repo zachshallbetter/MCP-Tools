@@ -22,7 +22,7 @@ npm run build                      # builds the MCP server (src/mcp-server/dist)
 Start the HTTP API, either with Docker:
 
 ```bash
-cd docker && docker-compose up -d
+npm start
 ```
 
 or directly:
@@ -33,7 +33,9 @@ cd src/http-server && npm start
 
 Check it: `curl http://localhost:3025/.identity`. Port 3025 is the default in both cases. The HTTP server has no environment variable for the port; to change it, change the compose port mapping or the `port` argument in `src/http-server/browser-connector-extended.js`.
 
-The root scripts `npm run start`, `stop` and `dev` call `docker-compose` from the repository root, but the compose file is `docker/docker-compose.yml`, so use the `docker:*` scripts (`npm run docker:up`, `docker:down`, `docker:logs`) or the commands above. `npm run test:api` points at a `tests/test-extended-api.js` that is not in the repository.
+Run `npm stop` from the repository root to stop the container. The root commands use
+`docker/docker-compose.yml` through `npm run docker:up` and `npm run docker:down`.
+Use `npm run docker:logs` to view the container logs. `npm run test:api` points at a `tests/test-extended-api.js` that is not in the repository.
 
 ## MCP server
 
