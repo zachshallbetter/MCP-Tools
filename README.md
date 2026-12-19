@@ -1,6 +1,8 @@
 # MCP-Tools
 
-A browser automation toolkit for local development, in two parts: an HTTP API server that drives Chromium (screenshots, Lighthouse audits, element interaction, JavaScript execution, network interception, and a WebDriver BiDi client), and an MCP server that exposes some of those calls as tools to MCP clients such as Cursor or Claude Desktop. It is for developers who want an agent or a script to inspect and test web pages from their own machine.
+**A browser automation toolkit for local development, in two parts: an HTTP API server that drives Chromium (screenshots, Lighthouse audits, element interaction, JavaScript execution, network interception, and a WebDriver BiDi client), and an MCP server that exposes some of those calls as tools to MCP clients such as Cursor or Claude Desktop.** It is for developers who want an agent or a script to inspect and test web pages from their own machine.
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 Status: personal project, last changed in September 2025. It is not packaged for npm and has not been hardened for use on a shared network (see [Security](#security)).
 
